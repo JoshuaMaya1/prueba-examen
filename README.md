@@ -1,0 +1,10 @@
+\##README
+
+
+
+\#Examen Parcial 2 Prueba -- Joshua Adrian Maya y Emilio Andres Gomez Robles --
+
+
+
+
+
